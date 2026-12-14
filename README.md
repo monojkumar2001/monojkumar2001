@@ -13,6 +13,7 @@
 
 **Backend:** Laravel · PHP · Node.js · MySQL · MongoDB
 **Frontend:** React · Next.js · TypeScript · Tailwind CSS
+**AI:** AI chatbots · LLM API integration (OpenAI, Gemini) · AI-powered automation
 
 ## Featured Projects
 
@@ -29,5 +30,6 @@
 - REST APIs with Laravel and Node.js
 - Modern frontends with React, Next.js, and TypeScript
 - Payment, order management, and admin dashboard systems
+- AI chatbots and LLM-powered features integrated into web products
 
 Open to full-time roles in Bangladesh and remote opportunities worldwide.
