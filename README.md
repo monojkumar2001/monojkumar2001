@@ -32,4 +32,11 @@
 - Payment, order management, and admin dashboard systems
 - AI chatbots and LLM-powered features integrated into web products
 
+## How I Work
+
+1. **Understand first** — I listen to the problem and clarify requirements before writing code
+2. **Plan in small steps** — clear milestones, so progress is visible at every stage
+3. **Build and share early** — working demos and regular updates, not silence until the end
+4. **Deliver and support** — tested delivery, deployment help, and support after launch
+
 Open to full-time roles in Bangladesh and remote opportunities worldwide.
